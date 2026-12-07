@@ -3784,7 +3784,7 @@
 			(uuid "f46eac78-a46e-40a3-b75a-7a5834d14d39")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0805_HandSoldering.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_1206_3216Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -4051,7 +4051,7 @@
 			(uuid "2c11027b-5e6e-4a68-950f-e01e41314b34")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0805_HandSoldering.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_1206_3216Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -7057,7 +7057,7 @@
 			(uuid "e93ea09b-b92b-4522-8511-d0d85d6a7675")
 		)
 		(embedded_fonts no)
-		(model "Housings_SOT-23_SOT-143_TSOT-6.3dshapes/SOT-23-6.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-6.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -7608,7 +7608,7 @@
 			(uuid "d98dc117-7771-4e83-b56e-4d9efd9958c3")
 		)
 		(embedded_fonts no)
-		(model "Housings_SOT-23_SOT-143_TSOT-6.3dshapes/SOT-23-6.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-6.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -9826,7 +9826,7 @@
 			(uuid "e6245874-3e07-4011-9756-58b685aaaae9")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0805_HandSoldering.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_1206_3216Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -11065,7 +11065,7 @@
 			(uuid "12e94b53-c5bf-4b28-8875-38284b75c97c")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0805_HandSoldering.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_1206_3216Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
