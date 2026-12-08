@@ -5494,7 +5494,7 @@
 		(at 161.26 97.6)
 		(descr "Through hole straight pin header, 2x03, 2.54mm pitch, double rows")
 		(tags "Through hole pin header THT 2x03 2.54mm double row")
-		(property "Reference" "REF**"
+		(property "Reference" "J3"
 			(at 1.27 -2.38 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -6362,7 +6362,7 @@
 		(at 151.4 91.05 90)
 		(descr "Through hole straight pin header, 2x05, 2.54mm pitch, double rows")
 		(tags "Through hole pin header THT 2x05 2.54mm double row")
-		(property "Reference" "REF**"
+		(property "Reference" "J2"
 			(at 1.27 -2.38 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -7808,7 +7808,7 @@
 		(at 167.36 97.59)
 		(descr "Through hole straight pin header, 2x10, 2.54mm pitch, double rows")
 		(tags "Through hole pin header THT 2x10 2.54mm double row")
-		(property "Reference" "REF**"
+		(property "Reference" "J4"
 			(at 1.27 -2.38 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -8247,7 +8247,7 @@
 		(at 161.25 126.7)
 		(descr "Through hole straight pin header, 2x02, 2.54mm pitch, double rows")
 		(tags "Through hole pin header THT 2x02 2.54mm double row")
-		(property "Reference" "REF**"
+		(property "Reference" "J6"
 			(at 1.27 -2.38 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -9230,7 +9230,7 @@
 		(at 161.25 107.6)
 		(descr "Through hole straight pin header, 2x06, 2.54mm pitch, double rows")
 		(tags "Through hole pin header THT 2x06 2.54mm double row")
-		(property "Reference" "REF**"
+		(property "Reference" "J5"
 			(at 1.27 -2.38 0)
 			(layer "F.SilkS")
 			(hide yes)
