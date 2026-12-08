@@ -7,6 +7,11 @@
 		(legacy_teardrops no)
 	)
 	(paper "A4")
+	(title_block
+		(title "SLC_PRTO_SMT G3 r1")
+		(date "2026-12")
+		(rev "G3 r1")
+	)
 	(layers
 		(0 "F.Cu" signal)
 		(2 "B.Cu" signal)
@@ -5489,7 +5494,7 @@
 		(at 161.26 97.6)
 		(descr "Through hole straight pin header, 2x03, 2.54mm pitch, double rows")
 		(tags "Through hole pin header THT 2x03 2.54mm double row")
-		(property "Reference" "REF**"
+		(property "Reference" "J3"
 			(at 1.27 -2.38 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -6357,7 +6362,7 @@
 		(at 151.4 91.05 90)
 		(descr "Through hole straight pin header, 2x05, 2.54mm pitch, double rows")
 		(tags "Through hole pin header THT 2x05 2.54mm double row")
-		(property "Reference" "REF**"
+		(property "Reference" "J2"
 			(at 1.27 -2.38 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -7803,7 +7808,7 @@
 		(at 167.36 97.59)
 		(descr "Through hole straight pin header, 2x10, 2.54mm pitch, double rows")
 		(tags "Through hole pin header THT 2x10 2.54mm double row")
-		(property "Reference" "REF**"
+		(property "Reference" "J4"
 			(at 1.27 -2.38 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -8242,7 +8247,7 @@
 		(at 161.25 126.7)
 		(descr "Through hole straight pin header, 2x02, 2.54mm pitch, double rows")
 		(tags "Through hole pin header THT 2x02 2.54mm double row")
-		(property "Reference" "REF**"
+		(property "Reference" "J6"
 			(at 1.27 -2.38 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -9225,7 +9230,7 @@
 		(at 161.25 107.6)
 		(descr "Through hole straight pin header, 2x06, 2.54mm pitch, double rows")
 		(tags "Through hole pin header THT 2x06 2.54mm double row")
-		(property "Reference" "REF**"
+		(property "Reference" "J5"
 			(at 1.27 -2.38 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -11155,6 +11160,19 @@
 				(justify mirror)
 			)
 		)
+		(property "MPN" "RC0805FR-07100KL"
+			(at 0 0 -90)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "189da175-767f-4063-943d-4e4689383832")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/efeca738-5cfb-42cb-8a27-2e1c0894adb3")
 		(sheetname "/")
 		(sheetfile "BREAD_Slice.kicad_sch")
@@ -11261,7 +11279,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "22uF"
+		(property "Value" "22u 25V X5R"
 			(at 0 -1.85 180)
 			(layer "B.Fab")
 			(uuid "38066050-c40a-425e-9ecf-e35d7e50e0dd")
@@ -11957,34 +11975,9 @@
 			)
 		)
 		(fp_text user "*"
-			(at -1.55575 2.601 180)
-			(unlocked yes)
-			(layer "B.SilkS")
-			(uuid "6ca3b4e4-aca0-49fe-9a2a-53ef474d4986")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(fp_text user "*"
 			(at -0.4699 1.4224 180)
 			(layer "B.Fab")
 			(uuid "518499e8-8d48-4584-bfea-adbf39bd908b")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(fp_text user "*"
-			(at -0.4699 1.4224 180)
-			(layer "B.Fab")
-			(uuid "a0295453-a6ec-472d-aef2-81ce8b8dc7ac")
 			(effects
 				(font
 					(size 1 1)
@@ -12136,6 +12129,19 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MPN" "CC0805KRX7R9BB104"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "9ed9ac35-4cd1-4ead-9b75-72328475801d")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 				(justify mirror)
@@ -12346,7 +12352,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "100n 50V X7R"
 			(at 0 -1.85 180)
 			(layer "B.Fab")
 			(uuid "a194b8c8-bf42-45f2-b61e-b8e3b728cdf5")
@@ -12553,7 +12559,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "22uF"
+		(property "Value" "22u 16V X5R"
 			(at 0 -1.85 0)
 			(layer "B.Fab")
 			(uuid "f0c236e3-cfe1-4af4-8050-4c664287d5b0")
@@ -12760,7 +12766,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "22uF"
+		(property "Value" "22u 16V X5R"
 			(at 0 -1.85 0)
 			(layer "B.Fab")
 			(uuid "15d37c7c-2d6b-4eb7-a630-72088728eb74")
@@ -13016,6 +13022,19 @@
 				(justify mirror)
 			)
 		)
+		(property "MPN" "RC0805FR-071KL"
+			(at 0 0 -90)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "a601d846-35c9-489d-8511-8840d4236c5f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/96369f0a-ce17-4d58-8fed-bed8db266f30")
 		(sheetname "/")
 		(sheetfile "BREAD_Slice.kicad_sch")
@@ -13122,7 +13141,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "4.7uH"
+		(property "Value" "4.7uH Isat>=1.4A"
 			(at 0 -2.28 0)
 			(layer "B.Fab")
 			(uuid "aa0338ce-d759-4269-8041-aceab5fedd00")
@@ -13154,6 +13173,19 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "2a75483d-7df8-43fe-bc55-53df1d0e8790")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MPN" "DFE322520FD-4R7M=P2"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "8491c5c6-d69c-4399-a687-3f0636b6499d")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13723,7 +13755,7 @@
 			(justify bottom mirror)
 		)
 	)
-	(gr_text "BREAD Slice\nPrototyping\nSMT Components\nSLC_PRTO_SMT\nR1 11-2026"
+	(gr_text "BREAD Slice\nPrototyping\nSMT Components\nSLC_PRTO_SMT\nG3 r1 12-2026"
 		(at 155.5 66 0)
 		(layer "B.SilkS")
 		(uuid "5abfd3cf-8b82-409d-b0dd-ab0b45a460bd")

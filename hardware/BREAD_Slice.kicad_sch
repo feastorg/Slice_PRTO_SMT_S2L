@@ -4,6 +4,11 @@
 	(generator_version "10.0")
 	(uuid "66043bca-a260-4915-9fce-8a51d324c687")
 	(paper "A4")
+	(title_block
+		(title "SLC_PRTO_SMT G3 r1")
+		(date "2026-12")
+		(rev "G3 r1")
+	)
 	(lib_symbols
 		(symbol "Connector:Conn_01x10_Socket"
 			(pin_names
@@ -3462,7 +3467,7 @@
 		(uuid "1fdd90da-358c-4591-9251-902d0c1fe9b7")
 	)
 	(junction
-		(at 41.91 111.76)
+		(at 41.91 114.3)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3be9b760-12b4-4d87-a24c-2ca197906999")
@@ -3885,13 +3890,23 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 102.87) (xy 52.07 91.44)
+			(xy 62.23 102.87) (xy 62.23 91.44)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "876e522e-87aa-4b90-ac4b-a07029223278")
+	)
+	(wire
+		(pts
+			(xy 52.07 102.87) (xy 62.23 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8ec8a105-0fa4-4949-ba48-89b3f9441d01")
 	)
 	(wire
 		(pts
@@ -4005,7 +4020,7 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 111.76) (xy 41.91 111.76)
+			(xy 44.45 114.3) (xy 41.91 114.3)
 		)
 		(stroke
 			(width 0)
@@ -4235,7 +4250,7 @@
 	)
 	(wire
 		(pts
-			(xy 41.91 111.76) (xy 41.91 107.95)
+			(xy 41.91 114.3) (xy 41.91 107.95)
 		)
 		(stroke
 			(width 0)
@@ -4255,7 +4270,7 @@
 	)
 	(wire
 		(pts
-			(xy 41.91 114.3) (xy 41.91 111.76)
+			(xy 41.91 116.84) (xy 41.91 114.3)
 		)
 		(stroke
 			(width 0)
@@ -5920,7 +5935,7 @@
 		(fields_autoplaced yes)
 		(uuid "2652242f-bdfd-4285-8d2a-ef528f3cd86e")
 		(property "Reference" "C2"
-			(at 44.45 93.9736 0)
+			(at 44.45 93.3386 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5930,8 +5945,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "100nF"
-			(at 44.45 96.5136 0)
+		(property "Value" "100n 50V X7R"
+			(at 44.45 95.8786 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6171,7 +6186,7 @@
 		(fields_autoplaced yes)
 		(uuid "32d4b980-678b-4a51-a970-9fff003bbb30")
 		(property "Reference" "C3"
-			(at 44.45 104.1336 0)
+			(at 43.434 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6181,13 +6196,13 @@
 				(justify right)
 			)
 		)
-		(property "Value" "22uF"
-			(at 44.45 106.6736 0)
+		(property "Value" "22u 16V X5R"
+			(at 43.434 109.855 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
 				(justify right)
 			)
@@ -6269,7 +6284,7 @@
 			)
 		)
 		(property "Value" "AP63205"
-			(at 31.75 96.52 0)
+			(at 34.29 112.395 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6418,7 +6433,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 41.91 114.3 0)
+		(at 41.91 116.84 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6428,7 +6443,7 @@
 		(dnp no)
 		(uuid "78397c31-dfa0-4b8b-8219-02e002c18346")
 		(property "Reference" "#PWR06"
-			(at 41.91 120.65 0)
+			(at 41.91 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6439,7 +6454,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 42.037 118.6942 0)
+			(at 42.037 121.2342 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6449,7 +6464,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 41.91 114.3 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6460,7 +6475,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 41.91 114.3 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6471,7 +6486,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 41.91 114.3 0)
+			(at 41.91 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6495,7 +6510,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:Heatsink_Pad")
-		(at 46.99 111.76 270)
+		(at 46.99 114.3 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6506,17 +6521,6 @@
 		(fields_autoplaced yes)
 		(uuid "8546dd41-4f49-45ae-9454-e1bc97ad45cd")
 		(property "Reference" "HS1"
-			(at 50.8 110.4773 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Heatsink_Pad"
 			(at 50.8 113.0173 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6527,8 +6531,19 @@
 				(justify left)
 			)
 		)
+		(property "Value" "Heatsink_Pad"
+			(at 50.8 115.5573 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 		(property "Footprint" "KMLib_Mounting:Thermal_Pad"
-			(at 45.72 112.0648 0)
+			(at 45.72 114.6048 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6539,7 +6554,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 45.72 112.0648 0)
+			(at 45.72 114.6048 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6550,7 +6565,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 46.99 111.76 0)
+			(at 46.99 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6591,7 +6606,7 @@
 		(fields_autoplaced yes)
 		(uuid "aa9de001-57be-438d-986c-720fcbdf25a1")
 		(property "Reference" "L1"
-			(at 43.18 99.06 0)
+			(at 43.18 98.425 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6601,8 +6616,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7uH"
-			(at 43.18 101.6 0)
+		(property "Value" "4.7uH Isat>=1.4A"
+			(at 43.18 100.965 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6635,6 +6650,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 41.91 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "DFE322520FD-4R7M=P2"
 			(at 41.91 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -6745,7 +6771,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 52.07 91.44 0)
+		(at 62.23 91.44 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6756,7 +6782,7 @@
 		(fields_autoplaced yes)
 		(uuid "b60028a9-7041-4806-9371-125e2269331d")
 		(property "Reference" "#PWR011"
-			(at 52.07 95.25 0)
+			(at 62.23 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6767,7 +6793,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 52.07 86.36 0)
+			(at 62.23 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6777,7 +6803,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 52.07 91.44 0)
+			(at 62.23 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6788,7 +6814,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 52.07 91.44 0)
+			(at 62.23 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6799,7 +6825,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 52.07 91.44 0)
+			(at 62.23 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6840,7 +6866,7 @@
 		(fields_autoplaced yes)
 		(uuid "bd6296d5-5edf-4cf1-99fb-e05739a3220a")
 		(property "Reference" "C4"
-			(at 54.61 104.1336 0)
+			(at 53.594 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6850,13 +6876,13 @@
 				(justify right)
 			)
 		)
-		(property "Value" "22uF"
-			(at 54.61 106.6736 0)
+		(property "Value" "22u 16V X5R"
+			(at 53.594 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
 				(justify right)
 			)
@@ -7109,13 +7135,13 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22uF"
+		(property "Value" "22u 25V X5R"
 			(at 25.4 67.3037 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
 				(justify left)
 			)
@@ -7230,6 +7256,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 58.42 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0805KRX7R9BB104"
 			(at 58.42 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -7757,6 +7794,17 @@
 				)
 			)
 		)
+		(property "MPN" "RC0805FR-071KL"
+			(at 93.98 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "554a25a5-d53b-4240-b985-ed13b5ea4a99")
 		)
@@ -7826,6 +7874,17 @@
 			)
 		)
 		(property "Description" "Pulls the bus e-stop line down: an open line reads LOW (stop)"
+			(at 101.6 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0805FR-07100KL"
 			(at 101.6 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -8074,6 +8133,17 @@
 			(justify left bottom)
 		)
 		(uuid "f5cfc139-67f5-4adf-aa75-eb0788a601d0")
+	)
+	(text "Build option B (12 V to Nano VIN) is not offered on this revision; see r2."
+		(exclude_from_sim no)
+		(at 73.66 55.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "795def42-a0d3-4f47-b00b-8df620995b64")
 	)
 	(sheet_instances
 		(path "/"
