@@ -13,7 +13,7 @@ cites Olimex's SMT-PROTOBOARD as the reference.
 **Board:** S, 70 × 100 mm · **MCU:** Arduino Nano ·
 **Generation:** G3 · details in [`slice.yaml`](slice.yaml)
 
-**Site:** [schematic, board renders, fab outputs and case](https://feastorg.github.io/Slice_PRTO_SMT_S2L/)
+**Site:** [schematic, board renders, fab outputs and case](https://feastorg.github.io/hardware/Slice_PRTO_SMT_S2L/)
 
 ## Connections
 
