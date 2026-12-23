@@ -6,7 +6,7 @@ slice before they get a board of their own. It carries the slice core
 field of through-hole prototyping pads at SMT pitches: twelve
 SOIC (1.27 mm) rows, eight SSOP (0.65 mm) rows, two SOT-23-6 sites and
 four dual 1206 sites, plus 2.54 mm grids (twelve 4×4, one 4×3), three of
-them tied to GND. Pin headers bring out the Nano's free pins and the +5V
+them tied to GND. Header holes bring out the Nano's free pins and the +5V
 and +3.3V rails, each against GND. [`docs/README.md`](docs/README.md)
 cites Olimex's SMT-PROTOBOARD as the reference.
 
@@ -17,17 +17,20 @@ cites Olimex's SMT-PROTOBOARD as the reference.
 
 ## Connections
 
-The breakout headers are 2.54 mm double rows beside the Nano. They have
-no reference designators on the board; in each, one row carries the
-signals and the other GND, and the silkscreen marks the GND side.
+The breakout headers J2-J6 are 2.54 mm double rows of holes beside the Nano.
+The board comes with no header in them: solder wires in, or fit pins or
+sockets to suit the circuit. Straight pins are Sullins PRPC0nnDAAN-RC, with
+nn the pins per row (PRPC005DAAN-RC for J2). The references are not printed on
+the board and the headers are not on the schematic; in each, one row carries
+the signals and the other GND, and the silkscreen marks the GND side.
 
 | Ref | Label on the board | What it carries |
 | --- | --- | --- |
-| 2×5 header | GND / D10 | D6, D7, D8, D9, D10, each beside a GND pin |
-| 2×3 header | D11 GND | D11, D12, D13, each beside a GND pin |
-| 2×10 header | 5V GND | +5V from the buck on one row, GND on the other |
-| 2×6 header | A0 GND | A7, A6, A3, A2, A1, A0, each beside a GND pin |
-| 2×2 header | 3V3 GND | +3.3V (the Nano's 3V3 pin) on one row, GND on the other |
+| J2, 2×5 | GND / D10 | D6, D7, D8, D9, D10, each beside a GND pin |
+| J3, 2×3 | D11 GND | D11, D12, D13, each beside a GND pin |
+| J4, 2×10 | 5V GND | +5V from the buck on one row, GND on the other |
+| J5, 2×6 | A0 GND | A7, A6, A3, A2, A1, A0, each beside a GND pin |
+| J6, 2×2 | 3V3 GND | +3.3V (the Nano's 3V3 pin) on one row, GND on the other |
 
 ## Nano pin map
 
@@ -37,19 +40,21 @@ signals and the other GND, and the silkscreen marks the GND side.
 | D3 | INT | bus INT |
 | D4 | SYNC | bus SYNC |
 | D5 | LED | WS2812B status LED |
-| D6-D13 | D6-D13 | 2×5 and 2×3 headers |
-| A0-A3, A6, A7 | A0-A3, A6, A7 | 2×6 header |
+| D6-D13 | D6-D13 | J2 and J3 |
+| A0-A3, A6, A7 | A0-A3, A6, A7 | J5 |
 | A4 / A5 | I2C_DAT / I2C_CLK | bus I2C |
 
 ## Status
 
 - Built: not yet built. The silkscreen title, on the back, reads
-  `BREAD Slice / Prototyping / SMT Components / SLC_PRTO_SMT / R1 11-2026`.
+  `BREAD Slice / Prototyping / SMT Components / SLC_PRTO_SMT / G3 r1 12-2026`.
+- Hand parts: A1 (Arduino A000005), D1 and J1 (Sullins PPTC101LGBN-RC).
+- Assembly: snap the JLC panel's rails off and sand the edge before soldering
+  the hand parts; a break-off tab sits partly in front of D1.
 - Tested: no bench records yet.
 - Known issues:
-  [#7](https://github.com/feastorg/Slice_PRTO_SMT_S2L/issues/7) (core
-  v1 follow-ups: buck value text, part numbers, silk title, template
-  parts this board lacks).
+  [#7](https://github.com/feastorg/Slice_PRTO_SMT_S2L/issues/7) (the
+  template's input parts, which this board lacks).
 
 ## Use
 
