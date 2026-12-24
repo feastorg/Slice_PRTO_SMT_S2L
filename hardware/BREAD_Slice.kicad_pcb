@@ -13402,7 +13402,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "4.7uH Isat>=1.4A"
+		(property "Value" "4.7uH Isat>=3A"
 			(at 0 -2.28 0)
 			(layer "B.Fab")
 			(uuid "aa0338ce-d759-4269-8041-aceab5fedd00")
@@ -14052,6 +14052,17 @@
 				(thickness 0.15)
 			)
 			(justify mirror)
+		)
+	)
+	(gr_text "BUS"
+		(at 134.6 41.63 0)
+		(layer "F.SilkS")
+		(uuid "5453f3eb-2418-5729-9824-4847883cb44d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
 		)
 	)
 	(segment

@@ -5,8 +5,8 @@ slice before they get a board of their own. It carries the slice core
 (bus socket, Nano, 12 V to 5 V buck, status LED and E-stop input) and a
 field of through-hole prototyping pads at SMT pitches: twelve
 SOIC (1.27 mm) rows, eight SSOP (0.65 mm) rows, two SOT-23-6 sites and
-four dual 1206 sites, plus 2.54 mm grids (twelve 4×4, one 4×3), three of
-them tied to GND. Header holes bring out the Nano's free pins and the +5V
+four dual 1206 sites, plus 2.54 mm grids (twelve 4×4, one 4×3), with one
+column of 12 pads tied to GND. Header holes bring out the Nano's free pins and the +5V
 and +3.3V rails, each against GND. [`docs/README.md`](docs/README.md)
 cites Olimex's SMT-PROTOBOARD as the reference.
 
@@ -31,6 +31,19 @@ the signals and the other GND, and the silkscreen marks the GND side.
 | J4, 2×10 | 5V GND | +5V from the buck on one row, GND on the other |
 | J5, 2×6 | A0 GND | A7, A6, A3, A2, A1, A0, each beside a GND pin |
 | J6, 2×2 | 3V3 GND | +3.3V (the Nano's 3V3 pin) on one row, GND on the other |
+
+The Nano's 3V3 pin gives 50 mA at most, from its FT232RL (Arduino A000005
+datasheet, power tree). Use the +5V headers and your own regulator for more.
+
+**The top row is a bus.** The 16 square pads along the top edge, marked BUS, are
+joined to each other and to nothing else.
+
+**Ground in the grid** is only the column at the right edge, 12 pads marked GND.
+Every other grid pad stands alone.
+
+**The adapters** (SOIC, SSOP, SOT-23-6 and 1206): each land goes to its own hole.
+The two 1206 places in one adapter are in series, and the joint between them has
+no hole.
 
 ## Nano pin map
 
@@ -57,6 +70,12 @@ the signals and the other GND, and the silkscreen marks the GND side.
   template's input parts, which this board lacks).
 
 ## Use
+
+**Do not plug USB into a Slice that sits in an unpowered Loaf.** USB feeds the
+Nano's +5V. From there current runs back through the buck (L1, then U1's
+internal switch) onto the +12V bus, at about 4 V by calculation. Every Slice in
+the Loaf shares that bus, so one laptop port may try to power them all. Power
+the Loaf first, or take the Slice out.
 
 Firmware: none; the board is a base for whatever circuit is built on it.
 A sketch for it must read the e-stop (D2 on a Nano) with no internal
