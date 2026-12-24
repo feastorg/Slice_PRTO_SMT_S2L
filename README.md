@@ -5,8 +5,8 @@ slice before they get a board of their own. It carries the slice core
 (bus socket, Nano, 12 V to 5 V buck, status LED and E-stop input) and a
 field of through-hole prototyping pads at SMT pitches: twelve
 SOIC (1.27 mm) rows, eight SSOP (0.65 mm) rows, two SOT-23-6 sites and
-four dual 1206 sites, plus 2.54 mm grids (twelve 4×4, one 4×3), three of
-them tied to GND. Header holes bring out the Nano's free pins and the +5V
+four dual 1206 sites, plus 2.54 mm grids (twelve 4×4, one 4×3), with one
+column of 12 pads tied to GND. Header holes bring out the Nano's free pins and the +5V
 and +3.3V rails, each against GND. [`docs/README.md`](docs/README.md)
 cites Olimex's SMT-PROTOBOARD as the reference.
 
