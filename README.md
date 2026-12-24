@@ -32,6 +32,19 @@ the signals and the other GND, and the silkscreen marks the GND side.
 | J5, 2×6 | A0 GND | A7, A6, A3, A2, A1, A0, each beside a GND pin |
 | J6, 2×2 | 3V3 GND | +3.3V (the Nano's 3V3 pin) on one row, GND on the other |
 
+The Nano's 3V3 pin gives 50 mA at most, from its FT232RL (Arduino A000005
+datasheet, power tree). Use the +5V headers and your own regulator for more.
+
+**The top row is a bus.** The 16 square pads along the top edge, marked BUS, are
+joined to each other and to nothing else.
+
+**Ground in the grid** is only the column at the right edge, 12 pads marked GND.
+Every other grid pad stands alone.
+
+**The adapters** (SOIC, SSOP, SOT-23-6 and 1206): each land goes to its own hole.
+The two 1206 places in one adapter are in series, and the joint between them has
+no hole.
+
 ## Nano pin map
 
 | Pin | Net | Purpose |
@@ -57,6 +70,12 @@ the signals and the other GND, and the silkscreen marks the GND side.
   template's input parts, which this board lacks).
 
 ## Use
+
+**Do not plug USB into a Slice that sits in an unpowered Loaf.** USB feeds the
+Nano's +5V. From there current runs back through the buck (L1, then U1's
+internal switch) onto the +12V bus, at about 4 V by calculation. Every Slice in
+the Loaf shares that bus, so one laptop port may try to power them all. Power
+the Loaf first, or take the Slice out.
 
 Firmware: none; the board is a base for whatever circuit is built on it.
 A sketch for it must read the e-stop (D2 on a Nano) with no internal
