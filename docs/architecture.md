@@ -21,7 +21,8 @@ The connectors, the pin map and the limits are in the
 - **E-stop:** the bus line reaches the buffer U2 (74LVC1G17) through R1 (1 kΩ), and U2 drives D2
   through R3 (1 kΩ). R2 (100 kΩ) pulls U2's input low, so an open line reads stop. A sketch
   cannot drive the bus line. Nothing on the board acts on a stop by itself: the sketch must. A
-  circuit you add that can move, heat or switch needs its own hardware gate on `ESTOP_BUF`.
+  circuit you add that can move, heat or switch needs its own hardware gate on `ESTOP_BUF`: solder to
+  R3's pad beside U2, on the back.
 - **Bus:** I2C (A4, A5), INT (D3) and SYNC (D4) go to the bus socket through the solder
   jumpers JP1-JP4.
 
