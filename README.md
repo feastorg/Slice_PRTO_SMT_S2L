@@ -2,7 +2,7 @@
 
 PRTO_SMT is a prototyping slice for trying out surface-mount parts on a
 slice before they get a board of their own. It carries the slice core
-(bus socket, Nano, 12 V to 5 V buck, status LED and E-stop input) and a
+(bus socket, Nano, 12 V to 5 V buck, status LED and e-stop buffer) and a
 field of through-hole prototyping pads at SMT pitches: twelve
 SOIC (1.27 mm) rows, eight SSOP (0.65 mm) rows, two SOT-23-6 sites and
 four dual 1206 sites, plus 2.54 mm grids (twelve 4×4, one 4×3), with one
@@ -26,10 +26,10 @@ the signals and the other GND, and the silkscreen marks the GND side.
 
 | Ref | Label on the board | What it carries |
 | --- | --- | --- |
-| J2, 2×5 | GND / D10 | D6, D7, D8, D9, D10, each beside a GND pin |
-| J3, 2×3 | D11 GND | D11, D12, D13, each beside a GND pin |
+| J2, 2×5 | D6 D7 D8 D9 D10 / GND | D6, D7, D8, D9, D10, each beside a GND pin |
+| J3, 2×3 | D11 D12 D13 / GND | D11, D12, D13, each beside a GND pin |
 | J4, 2×10 | 5V GND | +5V from the buck on one row, GND on the other |
-| J5, 2×6 | A0 GND | A7, A6, A3, A2, A1, A0, each beside a GND pin |
+| J5, 2×6 | A7 A6 A3 A2 A1 A0 / GND | A7, A6, A3, A2, A1, A0, each beside a GND pin |
 | J6, 2×2 | 3V3 GND | +3.3V (the Nano's 3V3 pin) on one row, GND on the other |
 
 The Nano's 3V3 pin gives 50 mA at most, from its FT232RL (Arduino A000005
@@ -41,6 +41,8 @@ joined to each other and to nothing else.
 **Ground in the grid** is only the column at the right edge, 12 pads marked GND.
 Every other grid pad stands alone.
 
+**30 V DC at most, never mains,** on the grids and the adapters.
+
 **The adapters** (SOIC, SSOP, SOT-23-6 and 1206): each land goes to its own hole.
 The two 1206 places in one adapter are in series, and the joint between them has
 no hole.
@@ -49,19 +51,28 @@ no hole.
 
 | Pin | Net | Purpose |
 | --- | --- | --- |
-| D2 | E_STOP_D2 | E-stop input, LOW = stop: bus E_STOP through R1 (1k), 100k pull-down R2 |
-| D3 | INT | bus INT |
-| D4 | SYNC | bus SYNC |
+| D2 | E_STOP_D2 | E-stop input, LOW = stop, through the buffer U2 |
+| D3 | INT/D3 | bus INT, through JP3 |
+| D4 | SYNC/D4 | bus SYNC, through JP4 |
 | D5 | LED | WS2812B status LED |
 | D6-D13 | D6-D13 | J2 and J3 |
 | A0-A3, A6, A7 | A0-A3, A6, A7 | J5 |
-| A4 / A5 | I2C_DAT / I2C_CLK | bus I2C |
+| A4 | I2C_DAT/A4 | bus I2C SDA, through JP2 |
+| A5 | I2C_CLK/A5 | bus I2C SCL, through JP1 |
+
+**D2 is the stack's e-stop. Never make it an output and never switch its pull-up on. Do not run
+example sketches that use pins 2 to 5:** D3, D4 and D5 are INT, SYNC and the status LED.
+U2 keeps such a sketch from holding the other Slices at run, but this Slice would no longer see a stop.
+
+JP1–JP4, named on the silkscreen beside "JP: BUS", are solder jumpers, bridged
+as made. Cut one to free its Nano pin from the bus.
 
 ## Status
 
 - Built: not yet built. The silkscreen title, on the back, reads
   `BREAD Slice / Prototyping / SMT Components / SLC_PRTO_SMT / G3 r1 12-2026`.
-- Hand parts: A1 (Arduino A000005), D1 and J1 (Sullins PPTC101LGBN-RC).
+- Hand parts: A1 (Arduino A000005) in two 1x15 2.54 mm female headers (Sullins PPTC151LFBN-RC or
+  equal), D1 and J1 (Sullins PPTC101LGBN-RC). JLC places the other 15 parts, all on the back.
 - Assembly: snap the JLC panel's rails off and sand the edge before soldering
   the hand parts; a break-off tab sits partly in front of D1.
 - Tested: no bench records yet.
@@ -71,11 +82,12 @@ no hole.
 
 ## Use
 
-**Do not plug USB into a Slice that sits in an unpowered Loaf.** USB feeds the
-Nano's +5V. From there current runs back through the buck (L1, then U1's
-internal switch) onto the +12V bus, at about 4 V by calculation. Every Slice in
-the Loaf shares that bus, so one laptop port may try to power them all. Power
-the Loaf first, or take the Slice out.
+**Fit the Loaf's printed guide, supply off, and check that pin 1 meets pin 1.** One pin off puts 12 V
+on the bus lines.
+
+**USB does not feed the Loaf.** On USB alone, everything on this Slice's +5V runs from the PC's
+port. The Nano's own fuse is 500 mA. D3 keeps USB off the +12V bus, apart from its leakage
+(B340A: 0.5 mA at most at 25 °C, 20 mA at 100 °C), and the buck stays off until the bus has 7 to 8 V.
 
 Firmware: none; the board is a base for whatever circuit is built on it.
 A sketch for it must read the e-stop (D2 on a Nano) with no internal
