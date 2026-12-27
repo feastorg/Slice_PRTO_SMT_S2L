@@ -15,9 +15,12 @@ and repeat it before you go on.
   the **stop lead**; one of 10 Ω, 10 W; and a Loaf with an [e-stop
   chain](https://github.com/feastorg/Loaf_x004/blob/main/docs/controller-wiring/index.md#e-stop) for the
   last test.
-- **A test sketch,** which does not exist yet. Once a second it prints `digitalRead(2)`, with `pinMode(2,
-  INPUT)` and never `INPUT_PULLUP`, and sets the one WS2812B on D5 red when D2 is LOW and green when it is
-  HIGH. It drives no other pin. Load it with the Nano on the desk.
+- **The test sketch** is in `firmware/`. Load it with the Nano on the desk, from the repo's root:
+  `pio run -d firmware -t upload`, then `pio device monitor -d firmware`, 115200 baud. It takes no
+  commands. Once a second it prints `D2:0` or `D2:1`: the Nano's D2, where 0 is stop. On the desk D2 is
+  open, so either is right there. On the board the LED, D1, is blue for a second after a reset, then red
+  while D2 is 0 and green while it is 1. **With the stop line open `D2:0` and red are right.** It sets no
+  other pin. Opening the monitor usually resets the Nano. It has not run on a board.
 - **Solder first** a header, or two wires, into J4 (5V GND), and solder nothing else into the prototyping
   area yet.
 - **What can hurt:** little here, but a short on 12 V burns you. Take rings and watches off. **With the
@@ -86,8 +89,9 @@ ends with the meter first. D3 keeps a reversed supply off the 5 V side, but do n
 ## Functions
 
 9. **LED and D2 with the sketch.** Switched off, clip the stop lead, open, from the row marked 5V at J4
-   through its 1 kΩ to J1 pin 6. The 5V hole of step 6 is taken by the Nano now. 12 V on, then USB. The LED
-   is red and the sketch prints 0. Close the lead: green, and 1. Open it: red, and 0. Then switch off.
+   through its 1 kΩ to J1 pin 6. The 5V hole of step 6 is taken by the Nano now. 12 V on, then USB. The
+   LED is blue for a second, then red, and the sketch prints `D2:0`. Close the lead: green, and `D2:1`.
+   Open it: red, and `D2:0`. Then switch off.
    - LED dark: check D1, and that the sketch uses D5. The number changes and the colour does not: the
      sketch.
 10. **A load on +5V.** Switched off, the Nano out, 10 Ω at J4, from the row marked 5V to the row marked
